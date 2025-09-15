@@ -1,0 +1,15 @@
+C:\База\Programming\C#\PianoItaliano\PianoItaliano\bin\Debug\PianoItaliano.exe.config
+C:\База\Programming\C#\PianoItaliano\PianoItaliano\bin\Debug\PianoItaliano.exe
+C:\База\Programming\C#\PianoItaliano\PianoItaliano\bin\Debug\PianoItaliano.pdb
+C:\База\Programming\C#\PianoItaliano\PianoItaliano\obj\Debug\PianoItaliano.csproj.AssemblyReference.cache
+C:\База\Programming\C#\PianoItaliano\PianoItaliano\obj\Debug\PianoItaliano.csproj.CoreCompileInputs.cache
+C:\База\Programming\C#\PianoItaliano\PianoItaliano\obj\Debug\PianoItaliano.exe
+C:\База\Programming\C#\PianoItaliano\PianoItaliano\obj\Debug\PianoItaliano.pdb
+Z:\Programming\C#\PianoItaliano\PianoItaliano\bin\Debug\PianoItaliano.exe.config
+Z:\Programming\C#\PianoItaliano\PianoItaliano\bin\Debug\PianoItaliano.exe
+Z:\Programming\C#\PianoItaliano\PianoItaliano\bin\Debug\PianoItaliano.pdb
+Z:\Programming\C#\PianoItaliano\PianoItaliano\obj\Debug\PianoItaliano.csproj.AssemblyReference.cache
+Z:\Programming\C#\PianoItaliano\PianoItaliano\obj\Debug\PianoItaliano.exe.config
+Z:\Programming\C#\PianoItaliano\PianoItaliano\obj\Debug\PianoItaliano.csproj.CoreCompileInputs.cache
+Z:\Programming\C#\PianoItaliano\PianoItaliano\obj\Debug\PianoItaliano.exe
+Z:\Programming\C#\PianoItaliano\PianoItaliano\obj\Debug\PianoItaliano.pdb
